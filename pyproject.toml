@@ -1,0 +1,9 @@
+[project]
+name = "requote"
+version = "0.1.0"
+description = "Local document automation: search an archive of Word quotes by part number, generate new branded quotes"
+requires-python = ">=3.10"
+dependencies = ["python-docx", "streamlit", "pillow"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
